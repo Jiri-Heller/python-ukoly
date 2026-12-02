@@ -1,0 +1,17 @@
+def prumer(seznam):
+    pocet_teplot = len (seznam)
+    soucet = 0
+    i = 0
+    while i < pocet_teplot:
+        soucet += seznam[i]
+        i+=1
+    return soucet / pocet_teplot
+
+
+
+teploty = [5, 5.2, 7.6, 6.5, 2.7, 0, -2.4]
+teploty.append(10.5)
+teploty.reverse()
+teploty.sort()
+print(teploty)
+print(prumer(teploty))
